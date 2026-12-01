@@ -507,6 +507,10 @@ h3 {
   font-family: 'Courier New', Courier, monospace;
 }
 
+.ugy-leiras {
+  padding: 16px 20px;
+}
+
 /* Hangulat */
 
 .vibe {
@@ -529,6 +533,7 @@ h3 {
 .vibe::after {
   content: "";
   position: absolute;
+  inset: 0;
   background: var(--hatter);
   opacity: var(--fatyol-erosseg, 0.4);
 }
