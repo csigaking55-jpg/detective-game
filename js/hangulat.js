@@ -1,6 +1,6 @@
 // Háttérvideó: magától indul, rejtett fülön és mozgáscsökkentésnél áll
 (function () {
-  const video = document.querySelector(".hangulat-video");
+  const video = document.querySelector(".vibe-video");
   if (!video) return;
 
   const kevesebbMozgas = window.matchMedia("(prefers-reduced-motion: reduce)");
