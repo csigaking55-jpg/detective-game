@@ -1,154 +1,163 @@
 /* MINDEGYIK OLDALRA  */
 
 :root {
-    --hatter: #382e28;      /* oldal háttere */
-    --papir: #eee2c5;       /* kártyák színe */
-    --szegely: #c5ad7f;     /* kártyák széle */
-    --tinta: #2e2216;       /* szöveg */
-    --halvany: #695846;     /* halványabb szöveg */
-    --arany: #cea729;       /* kiemelés */
-    --piros: #99241e;       /* pecsét */
+  --hatter: #382e28;
+  /* oldal háttere */
+  --papir: #eee2c5;
+  /* kártyák színe */
+  --szegely: #c5ad7f;
+  /* kártyák széle */
+  --tinta: #2e2216;
+  /* szöveg */
+  --halvany: #695846;
+  /* halványabb szöveg */
+  --arany: #cea729;
+  /* kiemelés */
+  --piros: #99241e;
+  /* pecsét */
 }
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    background: var(--hatter);
-    color: var(--tinta);
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    line-height: 1.5;
+  margin: 0;
+  background: var(--hatter);
+  color: var(--tinta);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  line-height: 1.5;
 }
 
 [hidden] {
-    display: none !important;
+  display: none !important;
 }
 
-h1, h2, h3 {
-    margin: 0 0 8px;
+h1,
+h2,
+h3 {
+  margin: 0 0 8px;
 }
 
 .container {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 0 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
 }
 
 .paper {
-    background: var(--papir);
-    border: 1px solid var(--szegely);
-    border-radius: 4px;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+  background: var(--papir);
+  border: 1px solid var(--szegely);
+  border-radius: 4px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
 }
 
 .section-title {
-    margin: 40px 0 16px;
-    color: var(--arany);
-    font-family: 'Courier New', Courier, monospace;
-    font-weight: normal;
-    text-transform: uppercase;
-    padding-bottom: 6px;
-    border-bottom: 1px solid var(--arany);
+  margin: 40px 0 16px;
+  color: var(--arany);
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: normal;
+  text-transform: uppercase;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--arany);
 }
 
 .site-header {
-    margin-top: 30px;
-    padding: 20px;
-    display: flex;
-    align-items: center;
-    gap: 20px;
+  margin-top: 30px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
 .logo {
-    width: 100px;
-    height: 100px;
-    flex-shrink: 0;
-    border: 2px solid var(--arany);
-    border-radius: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+  border: 2px solid var(--arany);
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
 
 .logo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .agency-name {
-    font-size: 2.3rem;
+  font-size: 2.3rem;
 }
 
 .agency-name span {
-    color: var(--arany);
+  color: var(--arany);
 }
 
 .site-header-desc {
-    margin: 0;
-    color: var(--halvany);
+  margin: 0;
+  color: var(--halvany);
 }
 
 .case-label {
-    margin: 0;
-    color: var(--piros);
-    font-family: 'Courier New', Courier, monospace;
+  margin: 0;
+  color: var(--piros);
+  font-family: 'Courier New', Courier, monospace;
 }
 
 .stamp {
-    display: inline-block;
-    padding: 2px 8px;
-    color: var(--piros);
-    border: 2px solid var(--piros);
-    font-family: 'Courier New', Courier, monospace;
-    text-transform: uppercase;
-    font-size: 0.8rem;
+  display: inline-block;
+  padding: 2px 8px;
+  color: var(--piros);
+  border: 2px solid var(--piros);
+  font-family: 'Courier New', Courier, monospace;
+  text-transform: uppercase;
+  font-size: 0.8rem;
 }
 
 .site-footer {
-    margin-top: 50px;
-    padding: 20px;
-    text-align: center;
-    color: var(--szegely);
-    border-top: 1px solid var(--arany);
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  color: var(--szegely);
+  border-top: 1px solid var(--arany);
 }
 
 /*   CSAK A FŐOLDALRA (index.html)  */
 
 .cases {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
 }
 
 .case-card {
-    display: block;
-    padding: 20px;
-    color: var(--tinta);
-    text-decoration: none;
-    transition: background 0.2s ease;
+  display: block;
+  padding: 20px;
+  color: var(--tinta);
+  text-decoration: none;
+  transition: background 0.2s ease;
 }
 
 .case-card:hover {
-    background: #fdf3de;
+  background: #fdf3de;
 }
 
 .case-card-head {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
 }
 
 .case-card-num {
-    color: var(--halvany);
-    font-family: 'Courier New', Courier, monospace;
+  color: var(--halvany);
+  font-family: 'Courier New', Courier, monospace;
 }
 
 .case-card-desc {
-    color: var(--halvany);
+  color: var(--halvany);
 }
 
 .case-card-cta {
@@ -181,23 +190,27 @@ h1, h2, h3 {
 }
 
 .creator-card-name {
-    margin: 0;
-    font-weight: bold;
+  margin: 0;
+  font-weight: bold;
 }
 
 .creator-card-role {
-    margin: 0;
-    color: var(--halvany);
+  margin: 0;
+  color: var(--halvany);
 }
 
 /* CSAK AZ ÜGYOLDALAKRA (ugy1, ugy2) */
 
 .theme-train {
-    --hatter: #282e33;
+  --hatter: #282e33;
+  --video-erosseg: 0.5;
+  --fatyol-erosseg: 0.5;
 }
 
 .theme-mansion {
-    --hatter: #3b2621;
+  --hatter: #3b2621;
+  --video-erosseg: 0.5;
+  --fatyol-erosseg: 0.5;
 }
 
 .facts {
@@ -321,12 +334,12 @@ h1, h2, h3 {
 }
 
 .timer.is-danger {
-    color: #ff6b5b;
-    border-color: #ff6b5b;
+  color: #ff6b5b;
+  border-color: #ff6b5b;
 }
 
 .game {
-    margin-top: 40px;
+  margin-top: 40px;
 }
 
 .game-phase {
@@ -368,7 +381,7 @@ h1, h2, h3 {
 }
 
 .suspect-picker button.is-active {
-    border-left: 4px solid var(--piros);
+  border-left: 4px solid var(--piros);
 }
 
 .transcript {
@@ -402,14 +415,14 @@ h1, h2, h3 {
 }
 
 .evidence-item-name {
-    margin: 0;
-    font-weight: bold;
+  margin: 0;
+  font-weight: bold;
 }
 
 .evidence-item-desc {
-    margin: 0;
-    color: var(--halvany);
-    font-size: 0.9rem;
+  margin: 0;
+  color: var(--halvany);
+  font-size: 0.9rem;
 }
 
 .evidence-item select {
@@ -442,7 +455,7 @@ h1, h2, h3 {
 }
 
 .result {
-    text-align: center;
+  text-align: center;
 }
 
 .result-score {
@@ -452,8 +465,8 @@ h1, h2, h3 {
 }
 
 .result.is-pass .result-stamp {
-    color: green;
-    border-color: green;
+  color: green;
+  border-color: green;
 }
 
 .board-modal {
@@ -465,7 +478,7 @@ h1, h2, h3 {
 }
 
 .board-modal::backdrop {
-    background: rgba(0, 0, 0, 0.7);
+  background: rgba(0, 0, 0, 0.7);
 }
 
 .board {
@@ -494,12 +507,45 @@ h1, h2, h3 {
   font-family: 'Courier New', Courier, monospace;
 }
 
+/* Hangulat */
+
+.vibe {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--hatter);
+}
+
+.vibe-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: screen;
+  opacity: var(--video-erosseg, 0.6);
+}
+
+.vibe::after {
+  content: "";
+  position: absolute;
+  background: var(--hatter);
+  opacity: var(--fatyol-erosseg, 0.4);
+}
+
+.container,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+
 /* TELEFONOS NÉZET */
 
 @media (max-width: 700px) {
   .site-header {
-      flex-direction: column;
-      text-align: center;
+    flex-direction: column;
+    text-align: center;
   }
 
   .cases,
@@ -507,24 +553,24 @@ h1, h2, h3 {
   .facts,
   .suspects,
   .board-grid {
-      grid-template-columns: 1fr;
+    grid-template-columns: 1fr;
   }
 
   .interrogation {
-      flex-direction: column;
+    flex-direction: column;
   }
 
   .suspect-picker {
-      width: 100%;
+    width: 100%;
   }
 
   .evidence-item {
-      flex-direction: column;
-      align-items: stretch;
+    flex-direction: column;
+    align-items: stretch;
   }
 
   .case-actions {
-      flex-direction: column;
-      gap: 10px;
+    flex-direction: column;
+    gap: 10px;
   }
 }
